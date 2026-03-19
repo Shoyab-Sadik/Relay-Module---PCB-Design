@@ -1,4 +1,4 @@
-# Pico Robotics 1-Channel Relay Module  
+# 1-Channel Relay Module - by Pico Robotics
 
 **Author:** M. Shoyab Sadik  
 **Organization:** Pico Robotics  
