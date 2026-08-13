@@ -77,5 +77,5 @@ The module can be used in **home automation, IoT projects, robotics, or any elec
 
 **M. Shoyab Sadik** – Pico Robotics  
 
-- [LinkedIn Profile](https://www.linkedin.com/in/your-profile/)  
+- [LinkedIn Profile](https://www.linkedin.com/in/shoyabsadik/)  
 - Contact Number: 01575317604  
