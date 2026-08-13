@@ -2,7 +2,7 @@
 
 **Author:** M. Shoyab Sadik  
 **Organization:** Pico Robotics  
-**Contact:** [LinkedIn Profile](https://www.linkedin.com/in/your-profile/)  
+**Contact:** [LinkedIn Profile](https://www.linkedin.com/in/shoyabsadik/)  
 
 ---
 
